@@ -279,6 +279,7 @@ class BootOperationTest {
         }
 
         @Test
+        @SuppressWarnings("PMD.MethodNamingConventions")
         void boot4_1() {
             var project = new AppProjectBlueprint(
                     new File("examples/4.1.x"),
