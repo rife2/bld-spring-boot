@@ -60,7 +60,7 @@ public void bootwar() throws Exception {
 Don't forget to include the right _Spring Boot Loader_ dependency to your project, such as:
 
 ```java
-var boot = bom("org.springframework.boot", "spring-boot-dependencies", version(4, 2, 0));
+var boot = bom("org.springframework.boot", "spring-boot-dependencies", version(4, 2, 1));
 scope(compile)
         .include(boot)
         .include(dependency("org.springframework.boot", "spring-boot-starter"))
